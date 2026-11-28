@@ -29,6 +29,10 @@ A minimal, repeatable paid ads framework for SaaS: stop overcomplicating, focus 
 - Find **bottom of funnel keywords** related to the product — terms where the searcher is ready to buy or sign up (e.g., "best [tool] for [use case]", "[product] pricing", "[product] alternative", "[product] review", "[category] software")
 - Use **phrase match bidding** on those keywords — broad match wastes budget, exact match is too narrow. Phrase match captures relevant variations without overbroadening.
 
+#### AI Max & AI-mode queries
+
+With AI Max on (or broad match reaching AI-mode surfaces), queries run ~3x longer than typed searches — full questions like "is X better than Y for Z". The long "is X better than Y for Z" queries are where comparison pages get picked off. Source the pages from competitor-claim recon (`content/aio` → "Competitor recon via their llms.txt"): every claim a competitor publishes in their llms.txt / llms-full.txt becomes a comparison page answered with your own numbers, and each head-to-head runs as its own ad group with the landing page matching the query.
+
 ### 2. Landing Pages
 
 - Every keyword group gets a dedicated landing page

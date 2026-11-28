@@ -69,6 +69,16 @@ Publish a plain-Markdown file at `/llms.txt` describing the site for LLMs: a one
 - https://example.com/lessons/takkyubin: Forward your luggage hotel-to-hotel
 ```
 
+### Phase 4.5: Competitor recon via their llms.txt (offense)
+
+Your own `llms.txt` is defense. A competitor's is free intelligence — they published it so AI would quote it, which means it states their positioning in their own words:
+
+1. **Fetch `https://<competitor>/llms.txt`.** Beware soft-404s: an SPA catch-all route returns 200 with the homepage HTML. Verify it's real — a genuine llms.txt starts with `# ` and serves as `text/plain`.
+2. **Link order = priorities.** The first section and first links are what they most want AI to quote — their positioning in one file.
+3. **Ctrl+F `vs`, `compare`, `alternative`.** Every name that appears is a competitor they want AI comparing them with — possibly you. Those pages are pre-written answers to questions your buyer hasn't asked yet.
+4. **Fetch `/llms-full.txt`.** Some sites inline the full text of every priority page: every claim, number, and promise, word for word.
+5. **Counter each claim.** Take their claims and answer each on your own comparison page with your own numbers (one page per head-to-head). Then distribute via paid search — see `content/paid-ads` ("AI Max & AI-mode queries"): AI-mode queries run ~3x longer than typed searches, and the long "is X better than Y for Z" queries are where comparison pages get picked up.
+
 ### Phase 5: Verify
 
 - Fetch pages as the bots do: `curl -A "PerplexityBot" <url>` and confirm full content renders server-side (no JS gate).
