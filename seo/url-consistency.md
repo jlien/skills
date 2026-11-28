@@ -40,6 +40,8 @@ Neither www nor non-www is better. Pick one and never change it — consistency 
 
 In the server config (`.htaccess` or equivalent), redirect all non-canonical forms — http→https and www↔apex — to the chosen one. A 301 redirect is not the problem; **linking to a redirect** is. Every inbound and internal link should target the endpoint URL, not a URL that then redirects.
 
+Rails note: the trailing-slash half of this cannot be done with route constraints. The router normalizes `PATH_INFO` before matching (`Journey::Router::Utils.normalize_path` strips trailing slashes in `route_set.rb`), so a constrained wildcard route never sees the slash. Use a small Rack middleware above the router instead — still a server-level 301, just one layer up.
+
 ### 3. Make canonical tags match the chosen form
 
 For every page, confirm `<link rel="canonical">` uses the exact canonical host + scheme (and trailing-slash convention). Desktop check: view page source, Ctrl-F "canonical". A canonical pointing at a URL that redirects teaches Google not to trust your canonical tags.
