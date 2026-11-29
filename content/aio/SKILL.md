@@ -60,6 +60,8 @@ Sitemap: https://example.com/sitemap.xml
 
 Publish a plain-Markdown file at `/llms.txt` describing the site for LLMs: a one-line site summary, then a curated list of key URLs with one-line descriptions (think "sitemap written for a model"). Optionally `/llms-full.txt` with the full text of priority pages inlined. Generate it from the same data that builds the sitemap.
 
+> **Scope note (Google, 2026-07):** Google Search ignores `llms.txt` — it neither helps nor hurts visibility there. **Keep publishing it**: this phase targets assistant-style engines that actually read it, and Google's ignore-list doesn't transfer to other platforms. For Google specifically, the leverage is unique non-commodity content + plain technical health (see `google-ai-search-guide.md`).
+
 ```
 # Acme — Japanese learning for travelers
 > Short bilingual lessons teaching the exact phrases tourists need in Japan.
