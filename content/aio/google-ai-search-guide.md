@@ -26,7 +26,7 @@ This is Google's own position, so it overrides any third-party AEO/GEO advice wh
 
 ## What Google says to ignore
 
-- **`llms.txt`** — Google Search ignores it; it neither helps nor hurts rankings there. Fine to keep for other systems that read it.
+- **`llms.txt`** — Google Search ignores it; it neither helps nor hurts rankings there. **Keep publishing it anyway** (see `aio/SKILL.md` Phase 4): assistant-style engines and crawlers do read it, it costs nothing to maintain, and Google's stance doesn't transfer to other platforms.
 - **"Chunking" content** — no requirement to break content into small pieces; no ideal page length.
 - **Rewriting for AI** — no special AI-friendly register; models handle synonyms and intent, so chasing long-tail phrasings is unnecessary.
 - **Inauthentic "mentions"** — spam systems filter them; they don't move AI features.
