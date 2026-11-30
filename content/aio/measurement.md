@@ -147,3 +147,10 @@ agent/cron job — the same shape as any other scheduled report.
 - **`seo/` + GSC** — the GSC proxy overlaps SEO reporting; pull them in one pass.
 - **`llm-as-a-verifier`** — score panel responses at scale (genuine recommendation vs. a
   passing mention) instead of a brittle keyword grep.
+- **`content/question-sourcing`** — build the frozen query set from sales calls, tickets,
+  and community threads (real prompt phrasing, persona/country splits) instead of only
+  mining search data.
+- **`content/geo-variant-testing`** — two extra run-modes over this panel: same set from
+  other countries (answers change by market) and API vs consumer-app parity.
+- **`content/citation-landscape-audit`** — aggregate the citation output of these runs
+  into a domain leaderboard and reverse-engineer why the winners get cited.

@@ -7,7 +7,7 @@ license: MIT
 metadata:
   hermes:
     tags: [seo, gsc, aeo, content]
-    related_skills: [content-gap-analysis, aio, citation-hub]
+    related_skills: [content-gap-analysis, aio, citation-hub, question-sourcing]
 ---
 
 # GSC Question Farming
