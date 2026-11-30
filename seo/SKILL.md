@@ -37,7 +37,7 @@ Output a gap list ranked by impact.
 ### Phase 2: Foundational fixes (Tier 1 — highest ROI)
 
 1. **Per-page metadata** — unique `<title>` (~50-60 chars) and `<meta name="description">` (~140-160 chars) derived from the page's primary entity. Provide a layout slot (e.g. `content_for :description`) with a sensible sitewide default.
-2. **Canonical + host normalization** — self-referencing `<link rel="canonical">`; 301 non-canonical hosts (www↔apex, trailing slashes) to one form.
+2. **Canonical + host normalization** — self-referencing `<link rel="canonical">`; 301 non-canonical hosts (www↔apex, trailing slashes) to one form. Full audit in the `url-consistency` sub-skill.
 3. **Sitemap + robots** — a dynamic `sitemap.xml` listing every indexable URL with `lastmod`; reference it from `robots.txt`. Submit to Google Search Console + Bing Webmaster Tools.
 4. **Primary structured data** — add the JSON-LD type that matches the page's main entity (see Decision Framework). This is what unlocks rich results.
 
@@ -85,6 +85,7 @@ Output a gap list ranked by impact.
 - **`ruby-on-rails` skill** — implements the routes, helpers, and views; SEO supplies the spec (which tags, which schema, which routes need a sitemap entry).
 - **`technical-edge-cases` sub-skill** — companion for edge case audits. Run after the standard SEO audit if rankings are flat. Covers parameter handling, JS rendering, infinite scroll, mixed content, tracking params, and charset issues.
 - **`indexing-and-freshness` sub-skill** — after Tier-1 crawl infra, to speed up discovery/recrawl: IndexNow (Bing/Yandex; Google isn't a participant), the dead sitemap-ping / Indexing-API myths, honest `lastmod`, and video sitemaps (`<video:video>`). Run when the site publishes frequently.
+- **`url-consistency` sub-skill** — when www + non-www (or http + https, or trailing-slash variants) all resolve: the four-form duplicate-site problem, crawl-budget split, and the remediation order (301s at server level → canonicals → internal links → sitemap → citations → GSC "Page with redirect" cleanup). Run when both host forms load or rankings are flat despite clean pages.
 - **`thin-page-audit` sub-skill** — when pages are crawled but **not indexed** ("Crawled/Discovered – currently not indexed"). Measure per-template main-content words + unique-text coverage, then thicken the thin templates (transcripts, FAQ, unique prose). Run when a large templated section has a low indexed-count.
 - **`search-engine-submission` sub-skill** — the first-time/launch-day act: which submission channel exists per engine (GSC, IndexNow bulk, Brave's submit-url, Apple's robots-only path) and the bulk-initial-submission playbook. Run once for a new site or section; hand off to `indexing-and-freshness` for steady-state pings.
 
