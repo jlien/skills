@@ -63,8 +63,24 @@ The companies that get AI-native do it in this order: people, data, workflows, g
 - **Is it safe to expand?** Only after the golden set passes on the current model and the kill switch has been tested.
 - **Is the program working?** AI spend shipped-to-customers, not pilots started.
 
+## Companion Skills
+
+These companions expand [Mar deHaym's enterprise-agent readiness checklist](https://x.com/mardehaym/status/2129886891575275864) — the 72 items an agent needs before it mutates a system of record, plus the 13 human roles it still assumes exist — into per-domain audit guides. Use this page for the adoption order and a companion when building or auditing that layer. The same author's code-agent twin lives in `software-factory/` (its `factory-*.md` companions cover the same ground for agents that ship code).
+
+| File | Covers | One-liner |
+| --- | --- | --- |
+| `agent-objectives.md` | Scope & policy | Bounded spec, code-enforced policy boundary, the 0% AI zone, tenant/regional scope, abstention policy. |
+| `agent-data.md` | Data & integrations | Dependency map, semantic layer and precedence, deterministic lookups, defensive parsing, feed-health monitoring. |
+| `agent-security.md` | Security & access | Read-only default, per-agent principals, vault secrets, injection defenses, sandboxed egress, 30-second kill switch. |
+| `agent-evals.md` | Quality gates | Golden set, per-risk thresholds, CI-gated regression, invariance and hallucination tests, drift detection. |
+| `agent-oversight.md` | Human oversight | Explicit handoff, stateful escalation, HITL gates with SLA timers, dual control, feedback capture. |
+| `agent-ops.md` | Runtime & operations | Headless runtime, checkpoints, idempotent writes, canary rollouts, one gateway, FinOps per case. |
+| `agent-governance.md` | Launch, audit & lifecycle | Contracts, shadow-mode parity, manual fallback, append-only audit logs, agent registry, handover plan. |
+| `agent-roles.md` | People | The 13 named owners the checklist assumes exist, each mapped to its failure mode. |
+
 ## Collaboration With the Other Skills
 
 - `code-review/SKILL.md` — Phase 5's "every PR goes through the same checks" is that skill's process applied to agent-authored code.
 - `CTO.md` — the technical-strategy owner for this playbook's build-vs-buy and gateway decisions.
 - `theory-of-constraints/SKILL.md` — Phase 3's dollar-per-task sizing is a throughput question: find the constraint before automating around it.
+- `software-factory/SKILL.md` — the code-agent sibling: when the workflow is software delivery, its 10-part factory and `factory-*.md` companions apply instead of (or alongside) these agent companions.
