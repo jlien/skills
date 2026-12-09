@@ -20,6 +20,8 @@ Credit: this comes from [Waqas (@googlewaqas)'s post on X](https://x.com/googlew
 
 Open the competitor's homepage, press Ctrl+U (view source), Ctrl+F for `GTM-`. The first hit is their Google Tag Manager container ID (format `GTM-XXXXXXX`). Copy it.
 
+Check sibling TLDs before concluding anything — one domain may serve a bare landing page with no tags at all while the real site sits on another.
+
 ### 2. Fetch the container itself
 
 Open `https://www.googletagmanager.com/gtm.js?id=GTM-XXXXXXX` in a browser. The full container loads as plain JavaScript. It has to be public — their own website loads it on every pageview — so there is nothing to log into and nothing to bypass. What you are reading is their entire tracking setup in one file.
@@ -32,9 +34,13 @@ Every `AW-` hit is a Google Ads conversion/account ID. More than one ID means mo
 
 Search the container for `linkedin`, `6sense`, `clearbit`, `hubspot` (and similar vendor strings). Each hit is a tool they use to identify and follow buyers around the internet — LinkedIn Insight Tag, intent data, de-anonymization, marketing automation.
 
+**A zero here is usually a false negative, not absence.** Third-party tags ship inside the container as custom HTML with the payload escaped — grep for `hubspot` returns 0 while `js.hs-scripts.com/<portal-id>.js` sits right there in an escaped `\u003Cscript src=…` tag. When a vendor grep comes back empty, extract every `"__html"` tag, decode the `\u003C`/`\/` escapes, and read the script URLs before concluding the tool is absent. The same applies to `AW-`: grep the homepage HTML too, since ids sometimes inline on the page but not in the container.
+
 ### 5. Search event names — what they optimize for
 
 Look for event names like `demo_booked`, `trial_start`, `pricing_view`. These are the exact actions they fire conversion pings on — the actions they are paying Google to find more of.
+
+Verify before reporting: `generate_lead`, `conversion`, `remarketing`, and `ads_event_page_view` appear in **every** gtm.js as Google-tag library internals. A hit is their configuration only when it sits inside a `"vtp_"`-keyed template structure, not in the library's constant tables.
 
 ### 6. Combine the four layers
 
