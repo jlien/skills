@@ -31,7 +31,7 @@ A minimal, repeatable paid ads framework for SaaS: stop overcomplicating, focus 
 
 #### AI Max & AI-mode queries
 
-With AI Max on (or broad match reaching AI-mode surfaces), queries run ~3x longer than typed searches — full questions like "is X better than Y for Z". The long "is X better than Y for Z" queries are where comparison pages get picked off. Source the pages from competitor-claim recon (`content/aio` → "Competitor recon via their llms.txt"): every claim a competitor publishes in their llms.txt / llms-full.txt becomes a comparison page answered with your own numbers, and each head-to-head runs as its own ad group with the landing page matching the query.
+With AI Max on (or broad match reaching AI-mode surfaces), queries run ~3x longer than typed searches — full questions like "is X better than Y for Z". The long "is X better than Y for Z" queries are where comparison pages get picked off. Source the pages from competitor-claim recon (`content/aio` → "Competitor recon via their llms.txt"): every claim a competitor publishes in their llms.txt / llms-full.txt becomes a comparison page answered with your own numbers, and each head-to-head runs as its own ad group with the landing page matching the query. Pair that with their measurement intel (`competitor-tag-recon.md`): the conversion events their container fires tell you what they bid on — and where you can out-bid them on deeper outcomes.
 
 ### 2. Landing Pages
 

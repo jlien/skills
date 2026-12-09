@@ -81,6 +81,8 @@ Your own `llms.txt` is defense. A competitor's is free intelligence — they pub
 4. **Fetch `/llms-full.txt`.** Some sites inline the full text of every priority page: every claim, number, and promise, word for word.
 5. **Counter each claim.** Take their claims and answer each on your own comparison page with your own numbers (one page per head-to-head). Then distribute via paid search — see `content/paid-ads` ("AI Max & AI-mode queries"): AI-mode queries run ~3x longer than typed searches, and the long "is X better than Y for Z" queries are where comparison pages get picked up.
 
+Positioning is only half the recon — their *measurement* is public too. Their GTM container (`https://www.googletagmanager.com/gtm.js?id=GTM-…`, found via `GTM-` in their homepage source) names the ad accounts, identification tools, and conversion events they optimize for: see `content/paid-ads/competitor-tag-recon.md`.
+
 ### Phase 5: Verify
 
 - Fetch pages as the bots do: `curl -A "PerplexityBot" <url>` and confirm full content renders server-side (no JS gate).
