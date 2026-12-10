@@ -40,6 +40,33 @@ In Google Search Console → Performance → add a filter → Query → switch t
 
 This matches every query of 7 or more words. Sort the result by impressions.
 
+### Question-word filter (companion regex)
+
+Credit: this filter and the triage rules below come from
+[Miracle Nnamdi's post](https://x.com/miracle_nnnn/status/2130550717593145780)
+(Dec 2026).
+
+The 7+ word filter finds *verbose* queries; the question-word filter finds
+*question-shaped* ones of any length — many good ones are short:
+
+```
+^(how|what|why|when|where|which|who|can|should|is|are|does|do)\b
+```
+
+Run both filters. The word-count filter catches long conversational prompts,
+the question-word filter catches "how does X work" queries that the word-count
+filter drops. Sort by impressions either way.
+
+## Triage the results
+
+Before writing anything new, three-way each picked query:
+
+- **A relevant page already exists?** Improve it — publishing a second page
+  for the same intent cannibalizes both.
+- **High impressions, low CTR?** The page is winning placement and losing the
+  click — rewrite the title, not the body.
+- **No relevant content at all?** Only then write new, targeted at the query.
+
 ## Workflow
 
 1. Open GSC Performance, add the regex filter above.
@@ -72,6 +99,7 @@ This matches every query of 7 or more words. Sort the result by impressions.
 ## Verification Checklist
 
 - [ ] Regex filter pasted exactly; query list is 7+ words only
+- [ ] Question-word filter also run; short question queries reviewed
 - [ ] Chosen query matches a product the site sells
 - [ ] Edit went to the URL Google actually shows for the query (Pages tab)
 - [ ] Heading is the query verbatim
