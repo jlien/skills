@@ -88,6 +88,7 @@ Output a gap list ranked by impact.
 - **`url-consistency` sub-skill** — when www + non-www (or http + https, or trailing-slash variants) all resolve: the four-form duplicate-site problem, crawl-budget split, and the remediation order (301s at server level → canonicals → internal links → sitemap → citations → GSC "Page with redirect" cleanup). Run when both host forms load or rankings are flat despite clean pages.
 - **`thin-page-audit` sub-skill** — when pages are crawled but **not indexed** ("Crawled/Discovered – currently not indexed"). Measure per-template main-content words + unique-text coverage, then thicken the thin templates (transcripts, FAQ, unique prose). Run when a large templated section has a low indexed-count.
 - **`search-engine-submission` sub-skill** — the first-time/launch-day act: which submission channel exists per engine (GSC, IndexNow bulk, Brave's submit-url, Apple's robots-only path) and the bulk-initial-submission playbook. Run once for a new site or section; hand off to `indexing-and-freshness` for steady-state pings.
+- **`self-hosted-seo-data` sub-skill** — when the alternative is a Semrush/SERP-vendor subscription: a self-owned SQLite store covering GSC rank sync, AI-visibility mention rate on your own inference box, niche seed-list backlink diffing, competitor sitemaps, and Wayback/Common Crawl backfill. Run when you need data about your domains and niche, not the whole web.
 
 ## Key Principles
 

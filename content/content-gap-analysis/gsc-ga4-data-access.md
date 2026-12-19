@@ -51,9 +51,42 @@ case ${#TOKEN} in [0-9][0-9][0-9]) echo "token len OK";; *) echo "token suspicio
 Notes:
 - JWT member order does not matter; the signature covers the exact
   `header.payload` string as encoded — b64 must be base64url (unpadded).
+
 - Ruby parses the PKCS#8 key directly and can sign the RS256 JWT itself
   (`OpenSSL::PKey::RSA`), skipping the OpenSSL CLI entirely — the cleaner
   path when a Ruby runtime is available.
+
+## Python route (no PEM extraction)
+
+If the pull already lives in Python, skip the JSON → PEM → openssl dance
+entirely: `cryptography` signs the JWT straight from the JSON key. Verified
+live 2026-12-19 with a `webmasters.readonly` GSC query from macOS system
+Python 3.9:
+
+```python
+import base64, json, time, urllib.parse, urllib.request
+from cryptography.hazmat.primitives import hashes, serialization
+from cryptography.hazmat.primitives.asymmetric import padding
+
+key = json.load(open(SA_JSON))  # service-account JSON
+now = int(time.time())
+b64 = lambda b: base64.urlsafe_b64encode(b).rstrip(b"=").decode()  # NOT urlsafe_encode64 — that's Ruby
+si = ".".join(b64(json.dumps(h).encode()) for h in (
+    {"alg": "RS256", "typ": "JWT"},
+    {"iss": key["client_email"], "scope": "https://www.googleapis.com/auth/webmasters.readonly",
+     "aud": "https://oauth2.googleapis.com/token", "iat": now, "exp": now + 3600}))
+priv = serialization.load_pem_private_key(key["private_key"].encode(), password=None)
+sig = priv.sign(si.encode(), padding.PKCS1v15(), hashes.SHA256())
+assertion = f"{si}.{b64(sig)}"
+token = json.loads(urllib.request.urlopen(urllib.request.Request(
+    "https://oauth2.googleapis.com/token",
+    data=urllib.parse.urlencode({"grant_type": "urn:ietf:params:oauth:grant-type:jwt-bearer",
+                                 "assertion": assertion}).encode())).read())["access_token"]
+```
+
+Long GSC scans outlive the ~60-min token: re-mint once on a 401 and retry
+the request. See `seo/self-hosted-seo-data.md` for the store this plugs
+into.
 
 ## GSC: search analytics
 
