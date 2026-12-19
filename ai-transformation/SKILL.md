@@ -62,6 +62,15 @@ The companies that get AI-native do it in this order: people, data, workflows, g
 
 The map above lays out the same decisions as a subway map: six lines (strategy & value, people & ownership, data & context, security & control, testing & quality, delivery & operations), 40 stations, six phases from Frame to Expand. Pick your goal station and follow its connections to the decisions it depends on.
 
+Station-by-station transcription of the map:
+
+- [Line A — Strategy & value (01–07)](references/decision-map-A-strategy.md)
+- [Line B — People & ownership (08–13)](references/decision-map-B-people.md)
+- [Line C — Data & context (14–19)](references/decision-map-C-data.md)
+- [Line D — Security & control (20–27)](references/decision-map-D-security.md)
+- [Line E — Testing & quality (28–33)](references/decision-map-E-testing.md)
+- [Line F — Delivery & operations (34–40)](references/decision-map-F-delivery.md)
+
 - **Where to start?** Phase 1 step 3 — the boring-task lists. Not the model, not the vendor.
 - **Which workflow first?** The one with a dollar number, one owner, and no money-or-customer write access.
 - **Is it safe to expand?** Only after the golden set passes on the current model and the kill switch has been tested.
