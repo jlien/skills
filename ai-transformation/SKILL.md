@@ -58,6 +58,10 @@ The companies that get AI-native do it in this order: people, data, workflows, g
 
 ## Decision Framework
 
+![Subway-style decision map: 40 decisions across six phases — frame, understand, prove, harden, adopt, expand](references/decision-map.jpeg)
+
+The map above lays out the same decisions as a subway map: six lines (strategy & value, people & ownership, data & context, security & control, testing & quality, delivery & operations), 40 stations, six phases from Frame to Expand. Pick your goal station and follow its connections to the decisions it depends on.
+
 - **Where to start?** Phase 1 step 3 — the boring-task lists. Not the model, not the vendor.
 - **Which workflow first?** The one with a dollar number, one owner, and no money-or-customer write access.
 - **Is it safe to expand?** Only after the golden set passes on the current model and the kill switch has been tested.
