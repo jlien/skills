@@ -12,6 +12,10 @@ This repository contains specialized agent skills for various roles and workflow
 - **ruby-on-rails/mutation-testing.md** - mutant: Ruby mutation testing — mutant-rspec/rails config, subject expressions, Rails hooks (eager load + per-worker DB isolation), incremental CI discipline, handling alive mutants, commercial-license caveat
 - **Project-Management.md** - Blocker tracking, dependency management, and status updates
 
+### Software Engineering
+
+- **software-engineering/package-layering.md** - Force the package graph before the code (Matt / tantaman): agent generates a package graph with layers as a file artifact, layers must never invert (enforced in CI via dependency-cruiser / eslint-plugin-boundaries / import-linter), iterate on the graph until layering holds, then write code; covers fan-in / blast-radius / dependency-cone rankings, drift re-scans against declared layers, and where the graph check slots into the `code-review` stack and `software-factory` code-map context
+
 ### Product & Technical Leadership
 
 - **CPO.md** - Chief Product Officer: strategic direction, market analysis, and roadmap
