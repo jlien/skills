@@ -72,6 +72,8 @@ For agent workflows, the graph file is also **code-map context**: hand it to the
 
 ## Collaboration Patterns
 
+- `architecture-drift-agent.md` — the scheduled agent that keeps this artifact honest; it diffs real imports against the declared layers on a cadence
+- `architecture-review-agent.md` — the per-PR agent that reviews dependency changes against this graph instead of re-deriving architecture from the file tree
 - `code-review/SKILL.md` — the no-inversion check is a mechanical layer of its review stack; the graph gives reviewers the context to judge whether a PR's new dependency is structurally sound
 - `software-factory/` — the graph *is* the code-map context layer that a factory needs before its first PR on real code
 - `llm-as-a-verifier/` — drift tracking (declared graph vs. real imports over time) is a `track` use case: a continuous probabilistic monitor of a long refactor
