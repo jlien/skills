@@ -21,6 +21,7 @@ Credit: checklist items from [Mar deHaym's post on X](https://x.com/mardehaym/st
 - a persistent, headless runtime outside anyone's laptop
 - durable state and database checkpoints (e.g., Postgres) so a failure at step 9 resumes instead of restarting at step 1
 - canary rollouts and independent rollback for prompts, tools, and model configs
+- DRY_RUN=true as the default ship state for every new workflow — the agent logs each action it would have taken, and the flip to live runs on shadow evidence, not a calendar date
 - prompts, schemas, and agent definitions version-controlled in Git with mandatory PR review
 - idempotency keys on every write tool so retries never double-pay an invoice or double-send an email
 - hard timeouts, retry caps, and loop breakers so one stuck task cannot hang the queue
@@ -38,6 +39,7 @@ Credit: checklist items from [Mar deHaym's post on X](https://x.com/mardehaym/st
 - **State is durable.** Database checkpoints (e.g. Postgres) mean a failure at step 9 resumes at step 9, not step 1.
 - **Triggers are event-driven** — webhooks, queues, schedules — with dead-letter handling for after-hours failures; load is tested at peak-season concurrency and API rate limits, not Tuesday afternoon traffic.
 - **Deploys are canaried and independently rollback-able:** prompts, tools, and model configs each roll back on their own.
+- **New workflows ship in DRY_RUN=true.** The agent logs every action it would have taken; the flip to live runs on shadow evidence, not a calendar date.
 - **Definitions live in Git.** Prompts, schemas, and agent definitions are version-controlled with mandatory PR review.
 - **Every write tool takes an idempotency key.** Retries must never double-pay an invoice or double-send an email.
 - **Runaway is bounded:** hard timeouts, retry caps, and loop breakers, so one stuck task cannot hang the queue.
@@ -45,6 +47,8 @@ Credit: checklist items from [Mar deHaym's post on X](https://x.com/mardehaym/st
 - **One gateway, inside the perimeter:** pinned model versions, logical model aliases, automated provider fallback. Deprecation tracking plus regression checks after every ERP or upstream API upgrade.
 - **Backups are immutable and restore is drilled,** with event replay for failed batches — an untested restore is a hope, not a backup.
 - **FinOps is designed in:** unit economics per completed case, per-key spend caps with hard circuit breakers, tiered model routing (cheap models for classification, frontier models only where evals prove the lift) with prompt caching, and cost tracked by cost center against an approved budget.
+
+Credit: [Mar deHaym's post on deterministic-code guardrails](https://x.com/mardehaym/status/2136408361570898255) (DRY_RUN-by-default shipping).
 
 ## Decision Framework
 
