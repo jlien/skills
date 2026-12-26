@@ -84,10 +84,10 @@ These companions expand [Mar deHaym's enterprise-agent readiness checklist](http
 | --- | --- | --- |
 | `agent-objectives.md` | Scope & policy | Bounded spec, code-enforced policy boundary, the 0% AI zone, tenant/regional scope, abstention policy. |
 | `agent-data.md` | Data & integrations | Dependency map, semantic layer and precedence, deterministic lookups, defensive parsing, feed-health monitoring. |
-| `agent-security.md` | Security & access | Read-only default, per-agent principals, vault secrets, injection defenses, sandboxed egress, 30-second kill switch. |
-| `agent-evals.md` | Quality gates | Golden set, per-risk thresholds, CI-gated regression, invariance and hallucination tests, drift detection. |
+| `agent-security.md` | Security & access | Read-only default, per-agent principals, vault secrets, injection defenses, sandboxed egress, ephemeral credential-free sandboxes, OBO federated identity, PII tokenization, approved MCP tool registry, 30-second kill switch. |
+| `agent-evals.md` | Quality gates | Golden set, per-risk thresholds, CI-gated regression, invariance and hallucination tests, overrides and mistakes become permanent test cases, drift detection. |
 | `agent-oversight.md` | Human oversight | Explicit handoff, stateful escalation, HITL gates with SLA timers, dual control, feedback capture. |
-| `agent-ops.md` | Runtime & operations | Headless runtime, checkpoints, idempotent writes, canary rollouts, one gateway, FinOps per case. |
+| `agent-ops.md` | Runtime & operations | Headless runtime, checkpoints, idempotent writes, DRY_RUN-by-default shipping, canary rollouts, one gateway, FinOps per case. |
 | `agent-governance.md` | Launch, audit & lifecycle | Contracts, shadow-mode parity, manual fallback, append-only audit logs, agent registry, handover plan. |
 | `agent-roles.md` | People | The 13 named owners the checklist assumes exist, each mapped to its failure mode. |
 
