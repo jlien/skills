@@ -63,7 +63,7 @@ Write one sentence per winner: "Domain X wins `<query class>` because `<property
 ### Phase 5: Get into the articles AI keeps quoting
 
 1. Identify the handful of human-written pages that dominate citations ("best X tools" listicles, comparison posts, benchmarks).
-2. Treat them as skyscraper-outreach targets with higher stakes: getting into the article the model quotes beats outranking it. Use the `skyscraper-approach` playbook — pitch a concrete addition (your data, a missing competitor row, a correction), not a link request.
+2. Treat them as skyscraper-outreach targets with higher stakes: getting into the article the model quotes beats outranking it. Use the `skyscraper-approach` playbook — pitch a concrete addition (your data, a missing competitor row, a correction), not a link request. Do not add self-promotional citations on Wikipedia or Reddit to manufacture a source; see `seo/link-spam-policy`.
 3. Log each target's status; re-check the citation table quarterly to see whether the article's citation share moved.
 
 ## Decision Framework
@@ -79,6 +79,7 @@ Write one sentence per winner: "Domain X wins `<query class>` because `<property
 - **`aio`** — owns making your pages citable; apply its extraction layer to the gaps Phase 3 exposes.
 - **`citation-hub`** — the play if Phase 3 shows winners have original data and you have none.
 - **`skyscraper-approach`** — the outreach mechanics for Phase 5.
+- **`seo/link-spam-policy`** — paid placements, user-generated citations, and other link tactics that do not belong in this outreach. Last verified 2027-01-01.
 - **`gsc-question-farming`** — sources the queries that feed the panel in the first place.
 
 ## Key Principles

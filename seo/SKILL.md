@@ -14,7 +14,7 @@ Make a site's pages discoverable, crawlable, and rich-result-eligible in classic
 - Surface page content as crawlable text (transcripts, captions, descriptions)
 - Protect Core Web Vitals (LCP, CLS, INP) and mobile usability
 - Build internal linking so crawl depth stays shallow and equity flows
-- Support off-page authority via link building (see `backlinks` and `link-building-strategy` sub-skills)
+- Support off-page authority via earned links (see `backlinks`, `link-building-strategy`, and `link-spam-policy`)
 
 
 ## Workflows
@@ -80,8 +80,9 @@ Output a gap list ranked by impact.
 
 - **`content-brief` skill** — owns the *words* (answer blocks, PAA-mapped H2s, EEAT). This skill owns the *markup and infrastructure* that make those words eligible for rich results. Hand off: content-brief produces the copy; SEO wraps it in title/description/schema.
 - **`aio` skill** — shares the JSON-LD plumbing. SEO adds `VideoObject`/`Article`; AIO adds `FAQPage`/`llms.txt`/crawler policy on top. Do them in one batch when possible.
-- **`backlinks` skill** — supplies the off-page half of SEO. This technical SEO skill makes pages linkable; the backlinks skill supplies the source database and outreach playbook to acquire those links.
+- **`backlinks` skill** — supplies the off-page half of SEO. This technical SEO skill makes pages linkable; the backlinks skill says which sources are editorial, which are profile hygiene, and which to leave unused for link equity.
 - **`link-building-strategy` skill** — execution arm for link acquisition. SEO ensures the landing page is technically flawless; the strategy skill provides the outreach scripts and campaign frameworks.
+- **`link-spam-policy` skill** — Google spam-policy limits, paid and affiliate `rel` rules, and the last-verified source list. Read it before any link tactic. Last verified 2027-01-01.
 - **`ruby-on-rails` skill** — implements the routes, helpers, and views; SEO supplies the spec (which tags, which schema, which routes need a sitemap entry).
 - **`technical-edge-cases` sub-skill** — companion for edge case audits. Run after the standard SEO audit if rankings are flat. Covers parameter handling, JS rendering, infinite scroll, mixed content, tracking params, and charset issues.
 - **`indexing-and-freshness` sub-skill** — after Tier-1 crawl infra, to speed up discovery/recrawl: IndexNow (Bing/Yandex; Google isn't a participant), the dead sitemap-ping / Indexing-API myths, honest `lastmod`, and video sitemaps (`<video:video>`). Run when the site publishes frequently.

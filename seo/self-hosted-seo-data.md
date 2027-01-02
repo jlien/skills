@@ -116,6 +116,9 @@ list that 403s your scraper is a seed lost forever.
 - `backlinks` and `link-building-strategy` — the acquisition playbooks; this
   skill supplies the *detection* half: knowing a competitor gained a link is
   the input to a Moving-Man or pitch campaign.
+- `link-spam-policy` — when a newly seen link looks bought, exchanged, or
+  auto-generated, treat it as a spam-policy problem rather than a tactic to
+  copy. Last verified 2027-01-01.
 - `gsc-question-farming` — its query mining runs on the same
   `gsc_daily` table this skill syncs.
 - `gsc-ga4-data-access` (content/content-gap-analysis companion) — the

@@ -1,157 +1,116 @@
 ---
-trigger: backlinks, link building, high DA sites, backlink sources, dofollow backlinks, free backlinks, editorial links, guest posting sites
+trigger: backlinks, link building, editorial links, guest posting sites, citation sources, profile hygiene, nofollow, dofollow backlinks
 ---
 
-# Backlink Sources: Top 50 High-Quality Places to Build Links
+# Backlink Sources: What to Pursue, What to Keep Accurate, What to Leave Unused
 
-A curated reference of the highest-value sites for acquiring backlinks, organized by tier and category. Sites are ranked by domain authority, editorial trust, and whether they pass SEO equity (dofollow vs. nofollow).
+A reference for where mentions and links are worth the work, organized by how the link is earned and how the platform treats it. Domain-authority scores are omitted: they do not show whether a link is editorial, qualified, or crawlable.
 
-Use this with the `link-building-strategy` skill for outreach scripts and tactical execution.
+Use this with `link-building-strategy` for outreach, and with `link-spam-policy` for the Google rules and `rel` attributes.
 
----
+**Last verified:** 2027-01-01
 
-## Tier 1: Editorial & Media (Highest Authority)
-
-These require earned placement — original data, digital PR, or a genuine editorial pitch. No shortcuts. They are the most valuable backlinks you can get.
-
-| # | Site | Type | Dofollow? | Best For |
-|---|------|------|-----------|----------|
-| 1 | **Wikipedia.org** | Reference / citation | nofollow (but massive trust) | Getting cited as a source in relevant articles |
-| 2 | **LinkedIn.com** | Articles / Pulse / Profile | nofollow | Thought leadership, long-form posts, author bio |
-| 3 | **Medium.com** | Guest publishing | dofollow | Niche publications, built-in audience |
-| 4 | **HubSpot.com** | Guest posts | dofollow | SaaS/marketing niche authority |
-| 5 | **Forbes.com** | Contributor program | dofollow | Strict editorial gates, high trust |
-| 6 | **BusinessInsider.com** | Digital PR | dofollow | Requires newsworthy data or story |
-| 7 | **Newsweek.com** | Digital PR | dofollow | Editorial placement, very high DA |
-| 8 | **BBC.com / CNN.com** | Digital PR | dofollow | Major media — earned, not bought |
-| 9 | **NBC / CBS / ABC / Fox affiliates** | Localized digital PR | dofollow | Regional angles are easier to pitch |
-| 10 | **.edu sites** (Harvard, MIT, etc.) | Resource / broken link replacement | dofollow | Hardest to get, highest trust tier |
-| 11 | **.gov sites** | Resource citations | dofollow | Exceptional authority if relevant |
-
-### How to Earn Tier 1 Links
-- **Digital PR**: Create original data/surveys, localize it, pitch to journalists. Backlinko case study: 6 campaigns earned 200+ editorial links from Newsweek, Time Out, and local affiliates.
-- **Broken link building**: Find broken pages on .edu/.gov sites, offer your content as replacement.
-- **The Moving Man Method**: Find expired competitor pages still earning links, suggest your content as replacement. One agency got 311 high-quality backlinks from a single campaign.
-- **Guest posting for relevance**: Target the "Citation Core" — sites AI platforms and Google consistently cite in your niche.
+Platform behavior below was checked against live pages or dated HTML on that review. Re-check the `rel` on the page you care about before counting a link. Google's spam policies page was last updated 2026-11-23: [spam policies](https://developers.google.com/search/docs/essentials/spam-policies).
 
 ---
 
-## Tier 2: Web 2.0 & Blogging Platforms
+## Pursue: earned editorial and media
 
-Create full profile pages and publish long-form content. These are dofollow and highly reliable.
+These need a genuine editorial reason: original data, a news angle, a replaced dead resource, or a selective contribution. They are the links worth pitching.
 
-| # | Site | DA | Best For |
-|---|------|----|----------|
-| 12 | **WordPress.com** | 92 | Free blog with full content control |
-| 13 | **Blogger.com** | 98 | Google-owned, instant indexation |
-| 14 | **Tumblr.com** | 96 | Microblogging with quick links |
-| 15 | **Wix.com** | 95 | Free website builder, profile links |
-| 16 | **Weebly.com** | 88 | Owned by Square, reliable |
-| 17 | **Google Sites** | 90 | Free, instant indexation, Google trusted |
+| Site | Type | Link treatment | Notes |
+|---|---|---|---|
+| Wikipedia | Independent citation | External links `nofollow` | Useful when independent editors cite a reliable source. Self-added promotional citations violate [Wikipedia:Spam](https://en.wikipedia.org/wiki/Wikipedia:Spam). Live article HTML uses `rel="nofollow"` on external links |
+| LinkedIn | Articles and profile | Treat as nofollow unless a live check shows otherwise | Thought leadership and identity. Do not publish thin posts for the link |
+| Medium | Open publishing | `ugc nofollow` | A 2026-11-12 HTML snapshot of a Medium story marks outbound links `rel="noopener ugc nofollow"`. Publish for readers. Do not count the link as ranking equity |
+| HubSpot blog | Selective guest post | Followed on checked blog posts | Guidelines limit pitches to the Marketing, Sales, Service, and Website blogs, allow one company link, and reject link-building schemes. A HubSpot Marketing Blog post checked for this review used followed outbound links (`rel="noopener"` only) |
+| Forbes | Staff reporting vs contributor | Contributor outbound link checked as nofollow | Staff reporting is earned media. A Forbes Contributor article snapshot from 2026-08-10 marks the outbound body link `rel="nofollow noopener noreferrer"`. Do not label contributor links dofollow |
+| Business Insider, Newsweek, BBC, CNN | Digital PR | Editorial, re-check `rel` | Requires a newsworthy story or data |
+| NBC / CBS / ABC / Fox affiliates | Localized digital PR | Editorial, re-check `rel` | Regional angles are easier to pitch |
+| Relevant `.edu` and `.gov` pages | Resource citation or broken-link replacement | Editorial, re-check `rel` | Only when the page's topic matches the resource |
 
-### Best Practice
-Create real content on these platforms — don't just drop a link. Write 500+ word articles that stand on their own. A thin page with one link is less valuable than a substantive article that happens to link to your main site.
+### How to earn these links
 
----
-
-## Tier 3: Document & Slide Sharing
-
-Upload PDFs, presentations, and documents with embedded links. These are dofollow and get indexed quickly.
-
-| # | Site | DA | Best For |
-|---|------|----|----------|
-| 18 | **SlideShare.net** (LinkedIn) | 94 | Presentations with embedded links in slides |
-| 19 | **Issuu.com** | 94 | PDFs, magazines, catalogs |
-| 20 | **Scribd.com** | 95 | Document sharing, high traffic |
-| 21 | **SpeakerDeck.com** | 72 | Clean, developer-friendly slide hosting |
-| 22 | **ZenWriting.net** | 54 | Free article submission platform |
-
-### Best Practice
-Upload valuable content (white papers, guides, slide decks) that people actually want to read. Links in the document body and author profile both pass value.
+- **Digital PR:** original data, localized, pitched as a story. The `link-building-strategy` skill has the workflow.
+- **Broken link replacement:** offer a working resource for a dead URL on a relevant page.
+- **Selective guest articles:** pitch publications that already cover the topic and can reject the piece. Large-scale guest posting for links is link spam when the links pass ranking credit or use optimized anchors. See `link-spam-policy`.
 
 ---
 
-## Tier 4: Image & Video Platforms
+## Do not use for link equity: self-published pages made for links
 
-Visual content platforms with profile links and description links.
+Google lists "creating low-value content primarily for the purposes of manipulating linking and ranking signals" as link spam. A free blog, site builder, or document upload created so the page can link back to the main site is that pattern, even when the host domain is large.
 
-| # | Site | DA | Dofollow? | Best For |
-|---|------|----|-----------|----------|
-| 23 | **YouTube.com** | 99 | Profile (dofollow), description (nofollow) | Video descriptions, channel links |
-| 24 | **Flickr.com** | 94 | dofollow | Profile + image description links |
-| 25 | **DeviantArt.com** | 87 | dofollow | Creative industry niches |
-| 26 | **Unsplash.com** | 87 | dofollow | Photography profile links |
-| 27 | **Dribbble.com** | 90 | dofollow | Design/tech niches |
-| 28 | **Behance.net** (Adobe) | 93 | dofollow | Creative portfolio, high DA |
-| 29 | **Vimeo.com** | 93 | nofollow | Premium video hosting |
-| 30 | **Coub.com** | 64 | dofollow | Short video loops, profile links |
+| Site | Why it is unused for equity |
+|---|---|
+| WordPress.com, Blogger, Tumblr, Wix, Weebly, Google Sites | Self-published pages on a third-party host. Fine as the organization's own site. A second copy of the site, or a thin post whose job is the outbound link, is low-value content made for links |
+| SlideShare, Issuu, Scribd, Speaker Deck | Document hosts. On a live SlideShare deck checked for this review, a URL in the description was plain text, not an `<a href>`. Do not plan on a followed link. Upload a deck when the audience is on that host |
+| ZenWriting.net | Remove from any active list. The homepage footer still reads "© 2019 Zen Writing" |
 
-### Best Practice
-Keep profiles complete and active. Link back to your main site in the profile bio, and for platforms that allow it, embed links in media descriptions.
+A real article on your own domain is the asset. Syndicating a short copy elsewhere for a link is the tactic to skip.
 
 ---
 
-## Tier 5: Social Bookmarking & Curation
+## Audience use only: image, video, and social platforms
 
-| # | Site | DA | Dofollow? | Best For |
-|---|------|----|-----------|----------|
-| 31 | **Pinterest.com** | 97 | dofollow | Pins with links, high traffic |
-| 32 | **Reddit.com** | 96 | nofollow (traffic value only) | Contextual links in comments, massive referral traffic |
-| 33 | **Quora.com** | 93 | nofollow (traffic value only) | Authoritative niche answers with links |
-| 34 | **Flipboard.com** | 93 | dofollow | Magazine-style content curation |
-| 35 | **Diigo.com** | 77 | dofollow | Social bookmarking, reliable |
-| 36 | **Mix.com** (ex-StumbleUpon) | 82 | dofollow | Content discovery bookmarking |
-| 37 | **Instapaper.com** | 73 | dofollow | Read-it-later profile links |
-| 38 | **Scoop.it** | 82 | dofollow | Topic-based content curation |
+Profile and description links on these hosts are easy to add and often exist for the profile, the audience, or the product listing. Using them as an SEO link source is the risky part. Older "dofollow" labels for this group were not reliable enough to keep.
 
-### Best Practice
-Bookmark genuinely useful content. Your profile pages accumulate authority over time as you curate quality resources in your niche. Don't spam — build a real curation presence.
+| Site | Use | Link note |
+|---|---|---|
+| YouTube, Vimeo | Publish video people came to watch | Keep the channel accurate. Do not treat description links as a ranking tactic |
+| Flickr, DeviantArt, Unsplash, Dribbble, Behance, Coub | Portfolio or photography presence when that is the work | Profile links are for visitors. Re-check `rel` if a link matters; do not assume followed |
+| Pinterest | Visual discovery and referral visits | On a public pin checked logged-out, the destination URL was in page data and `og:see_also`. The served HTML had no `<a href>` to that destination. Google generally crawls `<a href>` links. A pin is not a crawlable backlink |
+| Reddit, Quora | Answer questions in the community | Reddit's rules restrict self-promotion. Treat both as places to help readers. Re-check `rel` before counting a link |
+| Flipboard, Diigo, Mix, Instapaper, Scoop.it | Optional curation for an audience already there | Google names low-quality bookmark site links as link spam. Do not build profiles or bookmark lists for links |
 
 ---
 
-## Tier 6: Business & Professional Platforms
+## Profile hygiene and curated listings
 
-| # | Site | DA | Dofollow? | Best For |
-|---|------|----|-----------|----------|
-| 39 | **Crunchbase.com** | 89 | dofollow | Startup/company profiles |
-| 40 | **ProductHunt.com** | 87 | nofollow | SaaS launches, social proof |
-| 41 | **Goodreads.com** | 90 | dofollow | Author profiles (book/author niche) |
-| 42 | **GitHub.com** | 98 | dofollow | README links, project pages, profile |
-| 43 | **StackOverflow.com / StackExchange.com** | 95 | nofollow | Niche answers with citations (traffic + trust) |
-| 44 | **AngelList / Wellfound.com** | 82 | dofollow | Startup profile backlinks |
-| 45 | **AlternativeTo.net** | 77 | dofollow | Software listing + backlink |
+Complete the profiles customers and journalists already use. Keep the name, URL, and description consistent with the site. This is citation and identity work. It is a weak ranking lever, and a pile of off-topic directories is a spam pattern. Google names low-quality directory links as link spam.
 
-### Best Practice
-These are high-trust platforms. Complete your company/author profile thoroughly, link to your website, and participate genuinely. GitHub stars, StackOverflow reputation, and Crunchbase completeness all pass signals beyond just the backlink.
+Keep a listing only when the directory is relevant and curated:
+
+| Site | Keep when | Notes |
+|---|---|---|
+| Crunchbase, Wellfound | The organization is a company people look up | Accurate company profile |
+| GitHub | The organization publishes code | README and profile links for users of the project |
+| Product Hunt | There is a real product launch | See the Product Hunt note below |
+| AlternativeTo | The product is software people compare | Listing for discovery |
+| Stack Overflow / Stack Exchange | Someone can answer real questions | Treat as community participation. Do not drop links into answers |
+| Goodreads | The work is a book or an author page | Author profile only |
+| Awwwards | The work is a design or development site submitted for review | Curated, niche |
+| Steam Community | The product is a game | Niche profile only |
+| Relevant trade or local directories | A human editor or a known industry list maintains the directory | Skip paid "submit to 500 directories" lists |
+
+Removed from the old list:
+
+- **Moz Q&A.** Closed to new posts and replies on 12 December 2024. The live forum still shows that notice.
+- **About.me.** A generic bio page is profile decoration, not a curated directory.
+- **BigCommerce community.** Off-niche for most organizations, and a forum profile is a weak citation.
+
+### Product Hunt
+
+Product Hunt's "Visit website" control is an `<a href>`, not a script button. In December 2026 HTML:
+
+- Featured launches (Notion, Cursor, hiCreator) used `rel="noreferrer noopener"` on that button, with no `nofollow`, `ugc`, or `sponsored`.
+- A launch that was live and not featured (Lovable) kept `rel="noreferrer noopener ugc"` on the same button.
+- The secondary domain-text link stayed `ugc` on both featured and non-featured pages checked.
+
+Label: **featured launch, followed visit link; otherwise `ugc`.** Featuring is Product Hunt's decision. Re-check the live button, because this changed without a durable public spec. A launch is still worth doing for the audience when the product is ready.
 
 ---
 
-## Tier 7: Directories & Communities
+## Quick check before counting any link
 
-| # | Site | DA | Dofollow? | Best For |
-|---|------|----|-----------|----------|
-| 46 | **About.me** | 88 | dofollow | Simple bio page with multiple links |
-| 47 | **Moz.com Community** | 92 | dofollow | SEO community profile + forum posts |
-| 48 | **Awwwards.com** | 70 | dofollow | Design/dev agencies |
-| 49 | **SteamCommunity.com** | 80 | dofollow | Gaming niche profiles |
-| 50 | **BigCommerce.com** | 80 | dofollow | Ecommerce community/forums |
+1. Open the page and find the URL.
+2. Confirm it is an `<a href>`, not plain text or a button.
+3. Read `rel`. `nofollow`, `ugc`, or `sponsored` means Google will generally not follow it.
+4. Ask whether the page exists for readers. If the page exists so the link can exist, leave it.
 
-### Best Practice
-Only use niche-relevant directories. A backlink from an irrelevant directory is weaker and can appear manipulative. Quality over quantity — 10 good directory links beat 100 random ones.
+## Collaboration Patterns
 
----
-
-## Quick Reference: Top 10 Sites by Domain Authority
-
-| # | Site | DA | Category |
-|---|------|----|----------|
-| 1 | YouTube.com | 99 | Video |
-| 2 | Blogger.com | 98 | Web 2.0 |
-| 3 | GitHub.com | 98 | Business |
-| 4 | WordPress.com | 97 | Web 2.0 |
-| 5 | Pinterest.com | 97 | Bookmarking |
-| 6 | Wikipedia.org | 97 | Reference |
-| 7 | Tumblr.com | 96 | Web 2.0 |
-| 8 | Reddit.com | 96 | Bookmarking |
-| 9 | LinkedIn.com | 97 | Professional |
-| 10 | Quora.com | 93 | Q&A |
+- **`link-spam-policy`** — do-not-do list, paid and affiliate `rel` rules, source links, last-verified date.
+- **`link-building-strategy`** — broken links, digital PR, guest posts, unlinked mentions.
+- **`third-party-profile-consistency`** — keep the profiles you do maintain identical and current.
+- **`url-consistency`** — citations and profiles should use the canonical URL.
