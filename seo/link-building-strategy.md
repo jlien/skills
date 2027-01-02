@@ -4,7 +4,9 @@ trigger: link building, broken link building, moving man method, digital PR, gue
 
 # Link Building Strategy & Outreach Playbook
 
-Tactical playbook for earning high-quality backlinks. Covers the four proven strategies with step-by-step workflows, outreach templates, and best practices. Use with the `backlinks` skill for the full source reference list.
+Tactical playbook for earning high-quality backlinks. Covers the four proven strategies with step-by-step workflows, outreach templates, and best practices. Use with the `backlinks` skill for which sources are worth pursuing, and with `link-spam-policy` for Google's link-spam rules and `rel` attributes.
+
+**Last verified:** 2027-01-01. Policy source: [Google Search spam policies](https://developers.google.com/search/docs/essentials/spam-policies) (updated 2026-11-23).
 
 ---
 
@@ -114,6 +116,8 @@ I'd love to write this up for your audience. No heavy promotion — just origina
 - Include original data, personal experience, or case studies
 - Place your link contextually where it serves the reader
 - Avoid keyword-stuffed anchor text — use natural, branded, or URL anchors
+- Pitch only publications that can reject the piece. Paid posts, and large-scale guest posts whose links pass ranking credit, fall under Google's link-spam and site-reputation rules in `link-spam-policy`
+- Check the live `rel` after publication. Medium, for example, marks outbound story links `ugc nofollow`
 
 ### The Traffic Think Tank Example
 A post on Traffic Think Tank covering the best keyword research tools positioned Semrush as a top recommendation. Because Traffic Think Tank already ranked well for relevant searches, the placement built topical association that helped Semrush show up in AI Overviews.
@@ -145,18 +149,21 @@ No pressure either way — appreciate you including us.
 ## Best Practices Across All Strategies
 
 ### Do
-- ✓ Build a diverse backlink profile across multiple source types (editorial, Web 2.0, document sharing, profiles)
-- ✓ Prioritize relevance over DA — a DA 50 link from a topically relevant site is more valuable than a DA 90 link from an unrelated site
+- ✓ Earn links from editorial pages, relevant resource pages, and mentions an author chose to add
+- ✓ Prioritize topical relevance — a link from a site that covers the subject is more useful than a link from an unrelated high-authority domain
 - ✓ Use natural, varied anchor text (branded, URL, partial-match, generic)
 - ✓ Create genuinely useful content that people want to link to
+- ✓ Keep official profiles accurate, using the canonical URL
 - ✓ Track everything with a spreadsheet or CRM
 
 ### Don't
-- ✗ Buy links from PBNs or link farms — Google will de-index or penalize
+- ✗ Buy links, swap links, or use private blog networks — Google treats these as link spam. Details and the rest of the list are in `link-spam-policy`
+- ✗ Spread self-published posts across Web 2.0 blogs, document hosts, bookmarking sites, or profile pages for link equity. Google names low-value content made for links, and low-quality directory or bookmark links, as link spam
 - ✗ Over-optimize anchor text (exact-match keyword anchors look unnatural)
 - ✗ Spam directories or forum profiles with no real participation
 - ✗ Guest post on irrelevant sites just for the link
 - ✗ Build links too fast — a natural backlink profile grows gradually
+- ✗ Leave paid or affiliate links unqualified. Use `rel="sponsored"` (or `nofollow`) as described in `link-spam-policy`
 
 ### The Authority Signal Stack
 Use the `aio` skill alongside this one. High-quality backlinks from editorial sources do double duty:
@@ -176,7 +183,8 @@ A single high-quality editorial link simultaneously transfers authority, drives 
 
 ## Collaboration Patterns
 
-- **`backlinks` skill** — supplies the full reference list of 50 top sources with DA and notes. This skill supplies the execution playbook.
+- **`backlinks` skill** — which sources are editorial, which are profile hygiene, and which to leave unused for link equity. This skill supplies the execution playbook.
+- **`link-spam-policy` skill** — Google spam-policy reasons, `rel="sponsored"` / `ugc` / `nofollow` rules, and the source pages to re-check.
 - **`seo` skill** — ensures the destination pages are technically flawless (metadata, schema, speed) so they maximize the value of incoming links. Without on-page SEO, backlinks are wasted.
 - **`aio` skill** — editorial backlinks also improve AI citation probability. Coordinate link building with AIO content strategy.
 - **`content-brief` skill** — produces the linkable assets (data studies, guides, original research) that make outreach campaigns work.

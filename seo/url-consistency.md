@@ -56,7 +56,7 @@ Fetch `example.com/sitemap.xml`. Every entry must be the final 200 URL. Each cra
 
 ### 6. Align citations, social profiles, and backlinks
 
-Every link pointing back at the site — Google Business Profile, social profiles, press releases, directory citations — must use the canonical form. If the server redirects www→non-www but all backlinks use www, that redirect is costing link equity on every link. Audit social profiles and posts: what URL structure do they actually use?
+Every link pointing back at the site — Google Business Profile, social profiles, press releases, directory citations — must use the canonical form. If the server redirects www→non-www but all backlinks use www, that redirect is costing link equity on every link. Audit social profiles and posts: what URL structure do they actually use? Profile and citation URLs are identity hygiene; see `backlinks` and `link-spam-policy`.
 
 ### 7. Diagnose residue in Search Console
 
@@ -76,6 +76,7 @@ GSC → Indexing → Pages → "Page with redirect". For each, run URL Inspectio
 
 - **`seo` skill** — owns the full technical-SEO build order; its Phase 2 "canonical + host normalization" is the one-line version of this audit. This sub-skill is the deep diagnosis + remediation playbook.
 - **`backlinks` and `citation-hub` sub-skills** — supply the external links whose URL form must match the canonical host. When acquiring links, hand them the exact canonical URL to publish.
+- **`link-spam-policy` sub-skill** — citation cleanup is not a reason to add low-quality directory links. Last verified 2027-01-01.
 - **`technical-edge-cases` sub-skill** — companion edge-case audit. Where this skill normalizes hosts/scheme/slash, that one covers parameter and tracking-URL duplication — run both when rankings are flat despite clean pages.
 - **`thin-page-audit` sub-skill** — after consolidation, some pages may still be "Crawled – not indexed" for content-thinness reasons; that audit picks up where this one ends.
 

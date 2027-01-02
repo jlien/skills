@@ -14,7 +14,7 @@ metadata:
 
 Credit: the workflow comes from [@spreadjam's AEO checklist](https://x.com/spreadjam/status/2126441489412808894) (Nov 2026), genericized.
 
-Models resolve "who is this company?" from the highest-trust third-party pages: review sites, code forges, directories, app stores. When those pages disagree — two prices, three taglines, a product you sunset still listed — the answer averages them, or the model confuses you with a similarly named company. This skill is the sweep that keeps the entity signal identical everywhere you don't directly control.
+Models resolve "who is this company?" from the highest-trust third-party pages: review sites, code forges, directories, app stores. When those pages disagree — two prices, three taglines, a product you sunset still listed — the answer averages them, or the model confuses you with a similarly named company. This skill is profile hygiene: the sweep that keeps the entity signal identical everywhere you don't directly control. Accurate listings help people and models identify the organization. They are not a backlink or ranking campaign. See `seo/link-spam-policy` (last verified 2027-01-01).
 
 ## Core Responsibilities
 
@@ -90,4 +90,5 @@ For each inventory row:
 - **The model averages your profiles.** One stale price on a high-trust site can outweigh five correct ones on your own domain.
 - **Canonical block first, sweep second.** Without a single source of truth, the sweep just spreads three versions of the drift.
 - **Claimed profiles stay corrected; unclaimed ones re-drift.** Mark which is which in the inventory.
-- **Name collisions are resolved by qualifiers, not volume.** "X for Y" in every description does more than another backlink.
+- **Name collisions are resolved by qualifiers, not volume.** "X for Y" in every description does more than another listing.
+- **Hygiene is the job.** Claim and correct the profiles that already describe the organization. Do not create extra profiles to collect links.

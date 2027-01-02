@@ -42,8 +42,11 @@ Build a genuinely better resource:
 - Better visual design, structure, and readability
 - Include formats they missed (tables, screenshots, tools, templates)
 - Update all stats and references to current dates
+- Publish one page that earns the replacement. Do not spin many near-duplicate versions of it. Google's scaled content abuse policy covers many pages made primarily to manipulate rankings
 
-**Quality bar**: A reasonable person visiting your page should think "this is the best resource on this topic."
+**Quality bar**: A reasonable person visiting your page should think "this is the best resource on this topic." If the new page is only longer, or only a rewrite of the original, it is not ready to pitch.
+
+Policy note, last verified 2027-01-01: [Google Search spam policies](https://developers.google.com/search/docs/essentials/spam-policies). Link tactics around this page are in `seo/link-spam-policy`.
 
 ### Phase 4: Linker Discovery
 
@@ -94,6 +97,7 @@ Reach out via email or LinkedIn with a specific pitch:
 - **SEO team**: Identifies opportunities, runs backlink analysis, tracks results
 - **Outreach team**: Executes the linker outreach (can be the same person as SEO)
 - **Analytics team**: Monitors traffic impact from earned links
+- **`seo/link-spam-policy`**: outreach asks for an editorial link. It does not buy links, swap links, or place keyword anchors at scale
 
 ## Key Principles
 

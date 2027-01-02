@@ -15,7 +15,7 @@ Nearly every blog post, journalist, SaaS landing page, and now every AI answer n
 
 The person who publishes the first credible, structured, dated source for the number **becomes the claim** — and gets the link. The same asset gets cited inside ChatGPT, Google AI Overviews, and Perplexity, so one page compounds both SEO links and AI mentions.
 
-**Measured results (from the tactic's author, five pages May–Aug 2026):**
+**Reported results (from the tactic's author, five pages May–Aug 2026). These figures are an unverified claim. They are not a forecast, and they have not been re-measured in this repo:**
 
 - 80+ backlinks across five pages, zero cold outreach
 - 10 links from DR 60+ sites; one page earned 20 links on its own
@@ -102,4 +102,4 @@ Build per the Step 3 structure (Key Takeaways top block, question-style H2s, one
 
 - ["Stop Begging for Links. Build the Content Asset everyone links to." — Flavio Amiel, X (Sep 2026)](https://x.com/i/article/2098486326802743298)
 - Example hub: [Citation-Led Statistics Hub (SWAT SEO demo)](https://swatseo-stats.vercel.app/)
-- Related skills in this repo: `aio` (extraction + structured-data layer for the same page), `seo/link-building-strategy` (outreach-based complement), `content/skyscraper-approach` (competitive alternative)
+- Related skills in this repo: `aio` (extraction + structured-data layer for the same page), `seo/link-building-strategy` (outreach-based complement), `content/skyscraper-approach` (competitive alternative), `seo/link-spam-policy` (do not manufacture links to the hub; last verified 2027-01-01)
